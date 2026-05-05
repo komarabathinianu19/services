@@ -1,4 +1,4 @@
-export const API_BASE_URL = "http://192.168.0.12:8080/api/auth";
+export const API_BASE_URL = "http://192.168.0.5:8080/api/auth";
 
 export async function apiRequest(path, options = {}) {
   const response = await fetch(`${API_BASE_URL}${path}`, {

@@ -69,6 +69,7 @@ import ProviderNotificationsScreen from "./user/NotificationsScreen";
 import ProviderBookingDetailsScreen from "./user/BookingDetailsScreen";
 import ProviderLiveTrackingScreen from "./user/LiveTrackingScreen";
 import TrackBookingScreen from "./screens/TrackBookingScreen";
+import HelpSupportScreen from "./screens/HelpSupportScreen";
 
 const ROUTES = {
   Login: LoginScreen,
@@ -136,6 +137,7 @@ const ROUTES = {
   MyBookings: MyBookingsScreen,
   MyWallet: MyWalletScreen,
   MyProfile: MyProfileScreen,
+  HelpSupport: HelpSupportScreen,
   MedicalWorkersList: MedicalWorkersListScreen,
   WorkersCategoryList: WorkersCategoryListScreen,
   JobDetail: JobDetailScreen,
